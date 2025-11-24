@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shorts Collection — Online Clothes</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Small custom touches but only CSS (no external frameworks) */
+      .product-card img {
+        height: 210px;
+        object-fit: cover;
+      }
+      .badge-sale {
+        background: #e52e71;
+      }
+      .price {
+        font-weight: 700;
+      }
+      .strike {
+        text-decoration: line-through;
+        color: #999;
+      }
+      .hero {
+        background: linear-gradient(90deg, #f8f9fa 0%, #fff 100%);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#"
+          >Shorts<span class="text-primary">Shop</span></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#collection">Collection</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item ms-3">
+              <button
+                class="btn btn-outline-primary"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#cart"
+              >
+                Cart (0)
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <h1 class="display-6 mb-3">
+              Comfortable Shorts — Summer Essentials
+            </h1>
+            <p class="lead">
+              Browse our curated shorts collection — casual, sporty, and denim.
+              Built with Bootstrap only, responsive and ready to use.
+            </p>
+            <a href="#collection" class="btn btn-primary me-2"
+              >Shop Collection</a
+            >
+            <a href="#" class="btn btn-outline-secondary">Learn More</a>
+          </div>
+          <div class="col-md-6 d-none d-md-block text-end">
+            <img
+              src="./images/Shorts.avif"
+              alt="shorts"
+              class="img-fluid rounded shadow-sm"
+              style="max-height: 260px; object-fit: cover"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- FILTERS + COLLECTION -->
+    <section id="collection" class="py-5">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <div>
+            <h3 class="mb-0">Our Shorts</h3>
+            <small class="text-muted">Showing 12 items</small>
+          </div>
+          <div class="d-flex gap-2">
+            <div class="dropdown">
+              <button
+                class="btn btn-outline-secondary dropdown-toggle"
+                type="button"
+                data-bs-toggle="dropdown"
+              >
+                Sort
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="#">Popular</a></li>
+                <li><a class="dropdown-item" href="#">Newest</a></li>
+                <li>
+                  <a class="dropdown-item" href="#">Price: Low to High</a>
+                </li>
+              </ul>
+            </div>
+            <div class="btn-group" role="group" aria-label="size">
+              <button class="btn btn-outline-secondary">S</button>
+              <button class="btn btn-outline-secondary">M</button>
+              <button class="btn btn-outline-secondary">L</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Products grid -->
+        <div class="row g-4">
+          <!-- Product card (repeat) -->
+          <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card h-100 shadow-sm">
+              <img
+                src="./images/Casual Cotton Shorts.avif"
+                class="card-img-top"
+                alt="Casual shorts"
+              />
+              <div class="card-body d-flex flex-column">
+                <div
+                  class="d-flex justify-content-between align-items-start mb-2"
+                >
+                  <h6 class="card-title mb-0">Casual Cotton Shorts</h6>
+                  <span class="badge badge-sale text-white small">New</span>
+                </div>
+                <p class="mb-2 small text-muted">
+                  Lightweight, breathable — perfect for daily wear.
+                </p>
+                <div
+                  class="mt-auto d-flex justify-content-between align-items-center"
+                >
+                  <div>
+                    <div class="price">$24.00</div>
+                    <div class="strike small">$32.00</div>
+                  </div>
+                  <div>
+                    <button
+                      class="btn btn-sm btn-outline-primary me-2"
+                      data-bs-toggle="modal"
+                      data-bs-target="#quickView1"
+                    >
+                      Quick View
+                    </button>
+                    <button class="btn btn-sm btn-primary">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Copy similar product cards with different images and names -->
+          <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card h-100 shadow-sm">
+              <img
+                src="./images/Classic Denim Shorts.avif"
+                class="card-img-top"
+                alt="Denim shorts"
+              />
+              <div class="card-body d-flex flex-column">
+                <div
+                  class="d-flex justify-content-between align-items-start mb-2"
+                >
+                  <h6 class="card-title mb-0">Classic Denim Shorts</h6>
+                  <span class="badge bg-success small">Bestseller</span>
+                </div>
+                <p class="mb-2 small text-muted">
+                  Durable denim with a relaxed fit.
+                </p>
+                <div
+                  class="mt-auto d-flex justify-content-between align-items-center"
+                >
+                  <div>
+                    <div class="price">$34.00</div>
+                    <div class="small text-muted">Free shipping</div>
+                  </div>
+                  <div>
+                    <button
+                      class="btn btn-sm btn-outline-primary me-2"
+                      data-bs-toggle="modal"
+                      data-bs-target="#quickView2"
+                    >
+                      Quick View
+                    </button>
+                    <button class="btn btn-sm btn-primary">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card h-100 shadow-sm">
+              <img
+                src="./images/Active Sport Shorts.jpg"
+                class="card-img-top"
+                alt="Sport shorts"
+              />
+              <div class="card-body d-flex flex-column">
+                <div
+                  class="d-flex justify-content-between align-items-start mb-2"
+                >
+                  <h6 class="card-title mb-0">Active Sport Shorts</h6>
+                  <span class="badge bg-warning text-dark small">Sale</span>
+                </div>
+                <p class="mb-2 small text-muted">
+                  Quick-dry fabric, ideal for workouts.
+                </p>
+                <div
+                  class="mt-auto d-flex justify-content-between align-items-center"
+                >
+                  <div>
+                    <div class="price">$19.00</div>
+                    <div class="strike small">$25.00</div>
+                  </div>
+                  <div>
+                    <button
+                      class="btn btn-sm btn-outline-primary me-2"
+                      data-bs-toggle="modal"
+                      data-bs-target="#quickView3"
+                    >
+                      Quick View
+                    </button>
+                    <button class="btn btn-sm btn-primary">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- More cards (duplicated) -->
+          <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card h-100 shadow-sm">
+              <img
+                src="./images/Linen Relaxed Shorts.avif"
+                class="card-img-top"
+                alt="linen shorts"
+              />
+              <div class="card-body d-flex flex-column">
+                <div
+                  class="d-flex justify-content-between align-items-start mb-2"
+                >
+                  <h6 class="card-title mb-0">Linen Relaxed Shorts</h6>
+                  <span class="badge bg-info text-dark small">New</span>
+                </div>
+                <p class="mb-2 small text-muted">
+                  Light linen blend for hot days.
+                </p>
+                <div
+                  class="mt-auto d-flex justify-content-between align-items-center"
+                >
+                  <div>
+                    <div class="price">$29.00</div>
+                  </div>
+                  <div>
+                    <button
+                      class="btn btn-sm btn-outline-primary me-2"
+                      data-bs-toggle="modal"
+                      data-bs-target="#quickView4"
+                    >
+                      Quick View
+                    </button>
+                    <button class="btn btn-sm btn-primary">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- You can duplicate the above blocks to create more products -->
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK VIEW MODALS (examples) -->
+    <div class="modal fade" id="quickView1" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body p-4">
+            <div class="row">
+              <div class="col-md-6">
+                <img
+                  src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+                  class="img-fluid rounded"
+                />
+              </div>
+              <div class="col-md-6">
+                <h5>Casual Cotton Shorts</h5>
+                <p class="text-muted">Color: Navy • Sizes: S, M, L</p>
+                <p class="price h4">
+                  $24.00 <span class="small strike">$32.00</span>
+                </p>
+                <p>
+                  Soft breathable cotton with an elastic waist. Perfect for
+                  weekends and beach days.
+                </p>
+                <div class="d-flex gap-2">
+                  <select class="form-select w-auto">
+                    <option>Size: M</option>
+                    <option>S</option>
+                    <option>L</option>
+                  </select>
+                  <button class="btn btn-primary">Add to cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Additional quick view modals (IDs: quickView2, quickView3, quickView4) -->
+    <div class="modal fade" id="quickView2" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body p-4">Quick view 2 content</div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="quickView3" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body p-4">Quick view 3 content</div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="quickView4" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body p-4">Quick view 4 content</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- OFFCANVAS CART -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cart">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">Your Cart</h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <p class="text-muted">Your cart is empty. Add some shorts!</p>
+        <div class="mt-3">
+          <a href="#" class="btn btn-primary w-100">Checkout</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="py-4 bg-light mt-5">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div><small class="text-muted">© 2025 Shorts Shop</small></div>
+        <div>
+          <a href="#" class="text-muted me-3">Terms</a>
+          <a href="#" class="text-muted">Privacy</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

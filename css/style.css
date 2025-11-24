@@ -1,0 +1,371 @@
+/* ***********hover********** */
+/* Main navbar styling */
+.navbar-nav .nav-item {
+    position: relative;
+}
+
+/* Hidden dropdown card */
+.hover-card {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 300px;
+    background: #272626;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    padding: 15px;
+    z-index: 1000;
+}
+
+/* Show when hover */
+.nav-item:hover .hover-card {
+    display: block;
+}
+
+/* Inner content */
+.hover-card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.hover-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.hover-card li {
+    padding: 5px 0;
+}
+
+.hover-card li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+.hover-card li a:hover {
+    color: #007bff;
+}
+
+/* Individual cards inside mega menu */
+.mega-menu .hover-card {
+    position: static;
+    width: 250px;
+}
+
+/* ********************** */
+.navbar {
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.navbar .nav-link {
+    color: #333 !important;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #e52e71 !important;
+}
+
+.navbar-brand {
+    color: #333 !important;
+    letter-spacing: 1px;
+}
+
+.fa {
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.fa:hover {
+    color: #e52e71;
+    transform: scale(1.1);
+}
+/* icons */
+/* icon hovers */
+.icon-with-input {
+    position: relative;
+    display: inline-block;
+}
+
+/* --- hidden input by default --- */
+.hover-input {
+    position: absolute;
+    top: 120%;
+    transform: translateX(-50%) translateY(-5px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+/* show input on hover */
+.icon-with-input:hover .hover-input {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* --- Input style (modern rounded) --- */
+.ui-autocomplete-input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    font-size: 14px;
+    outline: none;
+    background-color: #fff;
+    transition: all 0.2s ease;
+}
+
+.ui-autocomplete-input:focus {
+    border-color: #e52e71;
+    box-shadow: 0 0 5px rgba(229, 46, 113, 0.3);
+}
+
+/* --- Icon toggle logic --- */
+.toggle-icon {
+    position: relative;
+    display: inline-block;
+}
+
+.search-icon,
+.close-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-80%, -80%);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+
+/* Hide close (X) by default */
+.close-icon {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.8);
+}
+
+/* When hovering, switch icons */
+.icon-with-input:hover .search-icon {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.8);
+}
+
+.icon-with-input:hover .close-icon {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+/* icon Settings  */
+/* --- Dropdown style --- */
+.lang-menu {
+    min-width: 180px;
+    padding: 12px;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.menu-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #555;
+    text-align: left;
+}
+
+.lang-menu .dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    font-size: 14px;
+    color: #333;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background 0.2s ease;
+}
+
+.lang-menu .dropdown-item:hover {
+    background: #f8f8f8;
+    color: #e52e71;
+}
+
+.lang-menu img {
+    border-radius: 3px;
+}
+
+/* icon Account */
+/* Hide dropdown by default */
+.user-info {
+    position: absolute;
+    top: 120%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-5px);
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+    min-width: 180px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+/* Show on hover */
+.icon-with-input:hover .user-info {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* Dropdown items */
+.user-info li a {
+    display: block;
+    padding: 8px 16px;
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.user-info li a:hover {
+    background: #f8f8f8;
+    color: #e52e71;
+}
+
+/* Optional: Add separator for wishlist/compare area */
+.user-info li+li {
+    border-top: 1px solid #f0f0f0;
+}
+
+/* Small arrow pointing up */
+.user-info::before {
+    content: "";
+    position: absolute;
+    top: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 6px;
+    border-style: solid;
+    border-color: transparent transparent #fff transparent;
+}
+
+/* ========== Contact Section ========== */
+.heading-section {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.row {
+    margin: 30px auto;
+    font-weight: 400;
+}
+
+/* Wrapper */
+.wrapper {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Info boxes (Address, Phone, etc.) */
+.dbox {
+    padding: 20px 10px;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+.dbox:hover {
+    background: #f9f9f9;
+    transform: translateY(-5px);
+}
+
+.icon {
+    width: 60px;
+    height: 60px;
+    background: #007bff;
+    color: white;
+    border-radius: 50%;
+    font-size: 24px;
+    margin: 0 auto 10px auto;
+}
+
+.text span {
+    font-weight: 600;
+    color: #222;
+}
+
+.text a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.text a:hover {
+    text-decoration: underline;
+}
+
+/* Contact form */
+.contact-wrap {
+    background: #f7f8fc;
+    border-radius: 8px;
+}
+
+.contact-wrap h3 {
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    font-weight: 500;
+    color: #555;
+}
+
+.form-control {
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    transition: border-color 0.3s;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: none;
+}
+
+/* Submit button */
+.btn-primary {
+    background: #007bff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background: #0056b3;
+}
+
+/* Right side image */
+.info-wrap {
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+    .info-wrap {
+        min-height: 400px;
+    }
+}
